@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f9f9f9;
+}
+
+li,
+a {
+  list-style: none;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: #a9a9a9;
+  padding: 10px 20px;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+form {
+  align-items: center;
+  max-width: 300px;
+  margin: 0 auto;
+  line-height: 2;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  font-weight: 700;
+  width: 100%;
+  padding: 5px;
+}
+
+label {
+  font-weight: 700;
+}
+
+button {
+  padding: 10px;
+  font-weight: 700;
+  background-color: #ff0000;
+  color: #fff;
+  margin: 5px 0;
+  border: none;
+}
+
+button:hover {
+  background-color: #fff;
+  color: #ff0000;
+  border: 2px solid #ff0000;
+}
+
+.authentication {
+  background-color: red;
+  background-image: url(../images/secure.jpg);
+  background-size: 100% auto;
+  background-position: center top;
+  height: 100vh;
+  background-repeat: no-repeat;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.authentication a {
+  background-color: red;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.authentication a:hover {
+  background-color: #fff;
+  border: 2px solid #ff0000;
+  color: #ff0000;
+}
+
+.login-container {
+  background-image: url(../images/secure-bg.jpg);
+  background-size: cover;
+  background-position: cover auto;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: #fff;
+  font-weight: 700;
+  padding: 20px;
+}
+
+.login-container a{
+  color: #0000ff;
+}
+
+.login-container form{
+  background-color: red;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.login-container input{
+  padding: 10px;
+}
+
+.login-container input:focus{
+  border:3px solid #0000ff;
+}
+
+.login-container button{
+  background-color: #fff;
+  color: #ff0000;
+  width: 50%;
+}

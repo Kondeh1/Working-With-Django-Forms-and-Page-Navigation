@@ -1,0 +1,29 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="{% static 'styles/style.css' %}" />
+  </head>
+  <body>
+    <nav>
+      <img src="{% static 'images/logo.png' %}" alt="logo" class="logo" />
+      <ul class="nav-links">
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <li><a href="{% url 'About' %}">About</a></li>
+        <li><a href="{% url 'Contact' %}">Contact</a></li>
+        <li><a href="{% url 'authentication' %}">Get Started</a></li>
+      </ul>
+    </nav>
+
+    <h1>Contact Page</h1>
+    <div class="container">
+      <form action="{% url 'contact-success' %}" method="get">
+        {% csrf_token %} {{form.as_p}}
+        <button>Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
